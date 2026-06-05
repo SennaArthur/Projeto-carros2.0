@@ -1,0 +1,344 @@
+p{
+    font-family: verdana,
+ geneva, tahoma, sans-serif;
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+ }
+ body{
+    text-align: center;
+    background-color: #272829;
+        text-align: center;
+        animation: mudarCor 5s infinite alternate;
+ }
+ h1 {
+    color: rgb(0, 0, 0);
+    font-size: 45px;
+}
+h2 {
+    color: rgb(226, 224, 224);
+    font-size: 45px;
+    border: solid 2px black;
+    padding: 10px;
+    background-color: #1f1f1f;
+}
+h4 {
+    color: rgb(231, 231, 231);
+}
+
+ img{
+    width: 700px;
+    margin: 20px auto;
+    max-width: 800px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+    transition: transform 0.4s ease;
+    border-radius: 10px
+ }
+ img:hover {
+    transform: scale(1.03);
+
+ }
+
+button{
+   background-color: rgb(0, 0, 0);
+   color: aliceblue;
+   border: none;
+   border-radius: 30px;
+   cursor: pointer;
+   padding: 12px 30px;
+   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+button:hover {
+    transform: translateY(-3px);
+  background-color: #1752aa;
+}
+header {
+    background-color: #1f1f1f;
+    padding: 15px;
+}
+
+header h1 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: chocolate;
+}  
+.tabela-carros {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border: 1px solid #ddd;
+}
+
+/* Estilo do Cabeçalho */
+.tabela-carros thead tr {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    text-align: left;
+    font-weight: bold;
+}
+
+.tabela-carros th, 
+.tabela-carros td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+}
+
+/* Efeito Zebra (Linhas Alternadas) */
+.tabela-carros tbody tr:nth-of-type(even) {
+    background-color: #f9f9f9;
+}
+
+/* Destaque para a Coluna de Especificações */
+.tabela-carros td:first-child {
+    font-weight: 600;
+    background-color: #f1f1f1;
+    width: 20%;
+}
+
+/* Efeito ao passar o mouse */
+.tabela-carros tbody tr:hover {
+    background-color: #f1f7ff;
+    transition: 0.3s;
+}
+
+/* Ajuste Responsivo para Celulares */
+@media screen and (max-width: 600px) {
+    .tabela-carros {
+        font-size: 12px;
+    }
+}
+/* =====================
+   MODO CLARO / ESCURO
+   ===================== */
+
+body[data-tema="claro"] {
+    background-color: #f0f0f0 !important;
+    animation: none !important;
+    color: #111;
+}
+
+body[data-tema="claro"] h1,
+body[data-tema="claro"] h3,
+body[data-tema="claro"] h4,
+body[data-tema="claro"] ol,
+body[data-tema="claro"] dl,
+body[data-tema="claro"] p {
+    color: #111;
+}
+
+body[data-tema="claro"] h2 {
+    background-color: #ddd;
+    color: #111;
+    border-color: #999;
+}
+
+body[data-tema="claro"] header {
+    background-color: #ddd;
+}
+
+body[data-tema="claro"] header h1 {
+    color: #111;
+}
+
+body[data-tema="claro"] nav ul li a {
+    color: #111;
+}
+
+body[data-tema="claro"] .secao-favoritos {
+    background-color: #e0e0e0;
+    color: #111;
+}
+
+body[data-tema="claro"] .fav-item {
+    background-color: #ffffff;
+    color: #111;
+    border-color: #bbb;
+}
+
+body[data-tema="claro"] footer {
+    background-color: #ddd;
+    color: #111;
+}
+
+body[data-tema="claro"] footer a {
+    color: #333;
+}
+
+/* =====================
+   CONTROLES DO HEADER
+   ===================== */
+.controles-header {
+    margin-top: 10px;
+}
+
+#tema-btn {
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 20px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.3s;
+}
+
+#tema-btn:hover {
+    background-color: #1752aa;
+    transform: translateY(-2px);
+}
+
+/* =====================
+   BOTÃO FAVORITAR
+   ===================== */
+.btn-favoritar {
+    background-color: #222;
+    color: #f0c040;
+    border: 2px solid #f0c040;
+    border-radius: 20px;
+    padding: 8px 22px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 8px 0;
+}
+
+.btn-favoritar:hover {
+    background-color: #f0c040;
+    color: #111;
+    transform: translateY(-2px);
+}
+
+.btn-favoritar.favoritado {
+    background-color: #f0c040;
+    color: #111;
+    font-weight: bold;
+}
+
+/* =====================
+   SEÇÃO DE FAVORITOS
+   ===================== */
+.secao-favoritos {
+    background-color: #1f1f1f;
+    border-radius: 12px;
+    padding: 20px 30px;
+    margin: 30px auto;
+    max-width: 700px;
+    text-align: left;
+}
+
+.secao-favoritos h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.fav-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 10px 16px;
+    margin: 8px 0;
+    color: #f0f0f0;
+    font-size: 16px;
+}
+
+.fav-remover {
+    background-color: #8b0000;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 5px 12px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background-color 0.3s;
+}
+
+.fav-remover:hover {
+    background-color: #cc0000;
+    transform: translateY(-1px);
+}
+
+/* =====================
+   FORMULÁRIO DE CONTATO
+   ===================== */
+#contato {
+    max-width: 600px;
+    margin: 30px auto;
+    text-align: left;
+    padding: 20px;
+}
+
+#contato label {
+    display: block;
+    color: #ddd;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-size: 15px;
+}
+
+body[data-tema="claro"] #contato label {
+    color: #222;
+}
+
+#contato input,
+#contato textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #555;
+    background-color: #2a2a2a;
+    color: #f0f0f0;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+body[data-tema="claro"] #contato input,
+body[data-tema="claro"] #contato textarea {
+    background-color: #fff;
+    color: #111;
+    border-color: #aaa;
+}
+
+#contato textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+footer {
+    background-color: #1a1a1a;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #aaa;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: chocolate;
+}

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Carros</title>
+    <link rel="stylesheet" href="Aula.css">
+</head>
+<body>
+
+<header>
+    <h1>Loja De Carros</h1>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#favoritos">Favoritos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+    <div class="controles-header">
+        <button id="tema-btn">☀️ Modo Claro</button>
+    </div>
+</header>
+
+<section id="home">
+    <h3>Conheça tudo sobre os melhores esportivos do mundo</h3>
+</section>
+<hr>
+
+<h2>BMW M4</h2>
+<img src="bmw m4 competition.jpg" alt="BMW M4">
+<br>
+<button class="btn-favoritar" data-carro="BMW M4 Competition">☆ Favoritar</button>
+<br><br>
+<hr>
+
+<video controls width="800" height="600">
+    <source src="videoplayback.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="pt-br" src="legendas.vtt" label="Português">
+</video>
+<h1>Som do motor BMW M4</h1>
+<audio controls>
+    <source src="videoplayback.m4a" type="audio/mpeg">
+</audio>
+
+<p>Conheça a potência e a engenharia de alto desempenho da BMW M4.</p>
+<ul>
+    <h4>
+        <li>A BMW M4 possui motor 3.0 litros TwinPower Turbo de seis cilindros em linha.</li>
+        <li>Oferecendo aceleração impressionante e dirigibilidade esportiva.</li>
+        <li>Seu design agressivo combina luxo, tecnologia e performance para uma experiência única ao volante.</li>
+    </h4>
+</ul>
+<a href="https://www.bmw.pt/pt/all-models/m-series/4-modelos/bmw-m4-coupe.html" style="font-size: 30px;">
+    <button>Clique aqui</button>
+</a>
+
+<h2>GT63s</h2>
+<img src="gt63s.jpg" alt="Mercedes-AMG GT 63 S">
+<br>
+<button class="btn-favoritar" data-carro="Mercedes-AMG GT 63 S">☆ Favoritar</button>
+<p>O Mercedes-AMG GT 63 S 4-Matic+ é a personificação do "luxo brutal".</p>
+<p>Ele combina a sofisticação de um sedã executivo com a alma de um supercarro de pista.</p>
+
+<h2>Audi R8</h2>
+<img src="audi.webp" alt="Audi R8">
+<br>
+<button class="btn-favoritar" data-carro="Audi R8 V10">☆ Favoritar</button>
+<p>O Audi R8 é o "Supercarro do dia a dia" e o último dos moicanos em termos de motorização purista.</p>
+
+<table class="tabela-carros">
+    <thead>
+        <tr>
+            <th>Especificação</th>
+            <th>BMW M4 Competition</th>
+            <th>Mercedes-AMG GT 63 S</th>
+            <th>Audi R8 V10</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Motorização</td>
+            <td>3.0L I6 Biturbo</td>
+            <td>4.0L V8 Biturbo (Híbrido)</td>
+            <td>5.2L V10 Aspirado</td>
+        </tr>
+        <tr>
+            <td>Cavalaria</td>
+            <td>530 cv</td>
+            <td>816 cv</td>
+            <td>620 cv</td>
+        </tr>
+        <tr>
+            <td>Aceleração (0-100)</td>
+            <td>3,5s</td>
+            <td>2,8s</td>
+            <td>3,1s</td>
+        </tr>
+        <tr>
+            <td>Tração</td>
+            <td>M xDrive (Integral)</td>
+            <td>4MATIC+ (Integral)</td>
+            <td>Quattro (Integral)</td>
+        </tr>
+        <tr>
+            <td>Velocidade Final</td>
+            <td>290 km/h</td>
+            <td>320 km/h</td>
+            <td>331 km/h</td>
+        </tr>
+    </tbody>
+</table>
+
+<section class="container-carros">
+    <h3>OUTROS MODELOS DE CARROS</h3>
+    <dl class="lista-esportivos">
+        <dt>Porsche 911 Turbo S (992.2)</dt>
+        <dd>O ponto de referência para qualquer superesportivo. Com tração integral e motor Boxer 3.7 de seis cilindros, ele faz o 0 a 100 km/h em surreais 2,7 segundos, sendo o rei da consistência em pistas e estradas.</dd>
+
+        <dt>Ferrari 296 GTB</dt>
+        <dd>A revolução híbrida da marca italiana. Combina um motor V6 biturbo com um motor elétrico para entregar 830 cv. É conhecida pela sua agilidade extrema e pelo ronco que lhe rendeu o apelido de "piccolo V12".</dd>
+
+        <dt>Lamborghini Revuelto</dt>
+        <dd>O sucessor do Aventador é um HPEV (High Performance Electrified Vehicle). Mantém o lendário motor V12 aspirado, mas agora auxiliado por três motores elétricos, ultrapassando a barreira dos 1.000 cv de potência.</dd>
+
+        <dt>McLaren 750S</dt>
+        <dd>Focada em leveza e pureza aerodinâmica. É uma evolução da 720S, pesando menos e entregando mais downforce. É considerada por muitos críticos como a experiência de direção mais comunicativa da categoria atual.</dd>
+    </dl>
+</section>
+
+<h3>CARROS MAIS POTENTES DO MUNDO</h3>
+<ol>
+    <li>Lotus Evija (~2.012 cv / 2.012 bhp):</li>
+    <dd>Este hipercarro elétrico britânico é atualmente o líder em potência pura.</dd><br>
+    <li>Rimac Nevera (~1.888 cv / 1.888 bhp):</li>
+    <dd>O hipercarro elétrico croata, amplamente conhecido por quebrar recordes de aceleração.</dd><br>
+    <li>Hennessey Venom F5 (~1.817 cv / 1.817 bhp):</li>
+    <dd>Com um motor V8 biturbo, o Hennessey Venom F5 americano se destaca como um dos carros a combustão mais potentes do mundo.</dd>
+</ol>
+
+<!-- SEÇÃO DE FAVORITOS -->
+<section id="favoritos" class="secao-favoritos">
+    <h2>⭐ Meus Favoritos</h2>
+    <div id="lista-favoritos"></div>
+</section>
+
+<section id="contato">
+    <h2>Entre em Contato</h2>
+    <form>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>Siga-nos nas redes sociais:</p>
+    <ul>
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">LinkedIn</a></li>
+    </ul>
+    <p>&copy; Todos os direitos reservados.</p>
+</footer>
+
+<hr><br><br>
+
+<script src="script.js"></script>
+</body>
+</html>
